@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello, I'm BagelGreen 🍃
 
-<!--
-**BagelGreen/BagelGreen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer who enjoys guitar
 
-Here are some ideas to get you started:
+- automation
+- clean code
+- testing
+- `Perl`
+- `PHP`
+- `Java & Kotlin`
+- `HTML & CSS`
+- `TypeScript & React`
+- Enjoys martial arts
+- Happiest with a coffee and a blank page
+- 📍 Around Manila
+- 🧪 Exploring Python
+- 🌱 Learning Czech and Bulgarian
+- 🔭 Currently building my dotfiles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for stopping by!_
